@@ -21,9 +21,14 @@ This will redirect TCP port 5080 from your host machine to 5080 port of your emu
 
 4. Register application with App HMI Type PROJECTION or NAVIGATION, and make sure that HMI Level is FULL:
 
+![navi_app_full](images/navi_app_full.png)
+
 5. Once app is activated, in your SPT open side menu and click `Streaming Services`.
 
 6. Start audio streaming by clicking start secure/unsecure audio service:
 
+![audio_stream](images/audio_stream.png)
 
 7. Start video streaming by clicking start secure/unsecure video service:
+
+![video_streaming](images/video_streaming.png)
