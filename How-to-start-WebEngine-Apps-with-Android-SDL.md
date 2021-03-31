@@ -1,5 +1,7 @@
 **Note**: Emulator should already be started at this point. HMI should be started and connected according to [guide](https://github.com/CustomSDL/sdl_core/wiki/How-to-connect-HMI-from-host-machine-to-Android-SDL) at this step.
 
+Make sure you have started deploy server from `sdl_hmi` folder: `./deploy_server.sh`
+
 1. First of all, locate ADB tool which is by default in your SDK folder:
 
 Android/Sdk/platform-tools
