@@ -6,4 +6,4 @@ Here you can find following instructions:
 * [How to connect mobile app to SDL running on Android emulator](https://github.com/CustomSDL/sdl_core/wiki/How-to-connect-mobile-app-to-SDL-running-on-Android-emulator)
 * [How to connect mobile app, running on one Android emulator, to SDL running on another Android emulator](https://github.com/CustomSDL/sdl_core/wiki/How-to-connect-mobile-app,-running-on-one-Android-emulator,-to-SDL-running-on-another-Android-emulator)
 * [How to start video and audio streaming with Android SDL](https://github.com/CustomSDL/sdl_core/wiki/How-to-start-video-and-audio-streaming-with-Android-SDL)
-* [How to start WebEngine Apps with Android SDL] (https://github.com/CustomSDL/sdl_core/wiki/How-to-start-WebEngine-Apps-with-Android-SDL)
+* [How to start WebEngine Apps with Android SDL](https://github.com/CustomSDL/sdl_core/wiki/How-to-start-WebEngine-Apps-with-Android-SDL)
