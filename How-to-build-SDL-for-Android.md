@@ -27,7 +27,7 @@ Note, that this is a one-time action. No need to do it every time.
 
 ## How to build Android APK
 1. Open Android SDL project **sdl_core** with the following structure:
-
+![project_structure](images/project_structure.png)
 
 2. Run Gradle (`File` --> `Sync Project with Gradle Files`)
 
