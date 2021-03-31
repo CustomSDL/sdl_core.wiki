@@ -29,3 +29,5 @@ Port - 12346
 
 6. Try to connect your application to SDL. If forwarding setup is correct, then you will see the application on HMI screen:
 
+![spt_on_hmi_screen](images/spt_on_hmi_screen.png)
+
