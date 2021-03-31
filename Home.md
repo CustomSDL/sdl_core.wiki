@@ -8,3 +8,5 @@ Here you can find following instructions:
 * [How to start video and audio streaming with Android SDL](https://github.com/CustomSDL/sdl_core/wiki/How-to-start-video-and-audio-streaming-with-Android-SDL)
 * [How to start WebEngine Apps with Android SDL](https://github.com/CustomSDL/sdl_core/wiki/How-to-start-WebEngine-Apps-with-Android-SDL)
 * [How to establish secure connection with Android SDL](https://github.com/CustomSDL/sdl_core/wiki/How-to-establish-secure-connection-with-Android-SDL)
+* [How to build Android ported SDL for Linux](https://github.com/CustomSDL/sdl_core/wiki/How-to-build-Android-ported-SDL-for-Linux)
+
