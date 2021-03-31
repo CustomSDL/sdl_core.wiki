@@ -12,10 +12,20 @@ This will redirect TCP port 2020 from your host machine to 2020 port of your emu
 
 3. Open your WebHMI, go to apps menu and click App Store. Click on `Hello WebEngine` app in the list:
 
+![hello_webengine](images/hello_webengine.png)
+
 4. Set `"enabled"` property to `true`:
+
+![webengine_enabled](images/webengine_enabled.png)
 
 5. Return to app list menu, click on `Hello WebEngine` app which should be highlighted with yellow font on the menu:
 
+![webengine_loaded](images/webengine_loaded.png)
+
 6. In the popup window, just click Activate App:
 
+![activate_webengine](images/activate_webengine.png)
+
 7. Application should be launched at this point:
+
+![webengine_active](images/webengine_active.png)
