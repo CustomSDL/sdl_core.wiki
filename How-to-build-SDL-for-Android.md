@@ -26,13 +26,13 @@ Note, that this is a one-time action. No need to do it every time.
 
 
 ## How to build Android APK
-1. Open Android SDL project **sdl_core** with the following structure:
+1. Open Android SDL project `sdl_core` with the following structure:
 
 ![project_structure](images/project_structure.png)
 
 2. Run Gradle (`File` --> `Sync Project with Gradle Files`)
 
-3. Run custom task `_buildFullsdlApk` to add all necessary shared libraries to bundle:
+3. Run custom task `_buildFullSdlApk` to add all necessary shared libraries to bundle:
 
 ![custom_task](images/android_custom_task.png)
 
