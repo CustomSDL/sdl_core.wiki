@@ -1,0 +1,36 @@
+## How to setup Android Studio properly
+
+1. Check if you have the necessary NDK version (now it should be 21.0.6113669 in your Android SDK folder).
+2. Open .bashrc (depending on terminal you are using) in your home folder and add a new function with all your specific paths:
+
+`function start_android_studio {`
+
+  `export ORG_GRADLE_NDK_DIR=/home/<usr_name>/Android/Sdk/ndk/21.0.6113669`
+
+  `export THIRD_PARTY_INSTALL_PREFIX=/home/<usr_name>/git/lib/android`
+
+  `export THIRD_PARTY_INSTALL_PREFIX_ARCH=/home/<usr_name>/git/lib/android`
+
+  `export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$THIRD_PARTY_INSTALL_PREFIX/lib`
+
+  `/home/<usr_name>/Programs/android-studio/bin/studio.sh`
+`}`
+
+Note, that this is a one-time action. No need to do it every time.
+
+3. Save the changes and restart the terminal in your system.
+
+4. Open terminal and type `start_android_studio`
+
+5. At this point, your Android Studio will be opened with the all required environment variables set, so gradle will be able to forward them to cmake.
+
+
+## How to build Android APK
+1. Open Android SDL project **sdl_core** with the following structure:
+
+
+2. Run Gradle (`File` --> `Sync Project with Gradle Files`)
+
+3. Run custom task to add all necessary shared libraries to bundle:
+
+4. Make project as usual (`Build` --> `Make Project`)
