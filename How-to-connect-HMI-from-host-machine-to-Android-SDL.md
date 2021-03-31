@@ -19,3 +19,4 @@ This is a default port for HMI to communicate with SDL. Is is specified in Flags
 4. Once HMI is started, you should see JSON commands in the console output of browser (can be opened by pressing F12).
 If you see following, then SDL has been successfully connected to the HMI:
 
+![hmi_connects_to_sdl](images/hmi_connect.png)
