@@ -1,0 +1,7 @@
+Here you can find following instructions:
+
+* [How to build SDL for Android](https://github.com/CustomSDL/sdl_core/wiki/How-to-build-SDL-for-Android)
+* [How to run SDL on Android emulator](https://github.com/CustomSDL/sdl_core/wiki/How-to-run-SDL-on-Android-emulator)
+* [How to connect HMI from host machine to Android SDL](https://github.com/CustomSDL/sdl_core/wiki/How-to-connect-HMI-from-host-machine-to-Android-SDL)
+* [How to connect mobile app to SDL running on Android emulator](https://github.com/CustomSDL/sdl_core/wiki/How-to-connect-mobile-app-to-SDL-running-on-Android-emulator)
+* [How to connect mobile app, running on one Android emulator, to SDL running on another Android emulator](https://github.com/CustomSDL/sdl_core/wiki/How-to-connect-mobile-app,-running-on-one-Android-emulator,-to-SDL-running-on-another-Android-emulator)
