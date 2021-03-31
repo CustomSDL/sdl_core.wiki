@@ -17,6 +17,8 @@ Build and deploy it to your emulator at this step.
 
 8. Upload all files and symlinks from your sdl_crt folder from step 5 into "security" folder:
 
+![security_folder](images/security_folder.png)
+
 9. Start SDL and connect it to HMI according to corresponding [guide](https://github.com/CustomSDL/sdl_core/wiki/How-to-connect-HMI-from-host-machine-to-Android-SDL).
 
 10. Copy file "spt_credential.pem" from your mobile_crt folder to your device with SPT (for example to SD card)
@@ -31,4 +33,4 @@ Build and deploy it to your emulator at this step.
 
 15. Now you can send any RPC with option "encrypted" and make sure that you can see "Protected: true" in corresponding response.
 
-16. You also can start secure service for audio or video streaming from menu "Stream Services" .
+16. You also can start secure service for audio or video streaming from menu "Stream Services" (see corresponding [guide](https://github.com/CustomSDL/sdl_core/wiki/How-to-start-video-and-audio-streaming-with-Android-SDL)).
