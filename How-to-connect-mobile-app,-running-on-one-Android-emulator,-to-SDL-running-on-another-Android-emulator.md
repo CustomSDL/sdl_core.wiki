@@ -12,7 +12,7 @@ This will redirect TCP port 12345 from your host machine to 12345 port of your e
 
 https://developer.android.com/studio/command-line/adb#forwardports
 
-3. Please note that you cannot run any adb commands if more than one emulator is running. So you need to run all necessary commands on this step (for example, forward all ports, which are used for video/audio streaming or WebEngine Apps).
+3. Please note that you cannot run any adb commands if more than one emulator is running. So you need to run all necessary commands on this step (for example, forward all ports, which are used for [video/audio streaming](https://github.com/CustomSDL/sdl_core/wiki/How-to-start-video-and-audio-streaming-with-Android-SDL) or [WebEngine Apps](https://github.com/CustomSDL/sdl_core/wiki/How-to-start-WebEngine-Apps-with-Android-SDL)).
 
 4. On your Android emulator open SDL compatible application of your choice and specify TCP settings:
 
