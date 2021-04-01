@@ -12,7 +12,7 @@ This will redirect TCP port 8087 from your host machine to 8087 port of your emu
 
 https://developer.android.com/studio/command-line/adb#forwardports
 
-This is a default port for HMI to communicate with SDL. Is is specified in Flags.js from HMI side, and in ServerPort parameter in ini file from SDL side. Note that SDL has a role of server and uses bind(), and HMI is a client and uses connect()
+This is a default port for HMI to communicate with SDL. It is specified in Flags.js from HMI side, and in ServerPort parameter in ini file from SDL side. Note that SDL has a role of server and uses bind(), and HMI is a client and uses connect()
 
 3. On your host machine, run HMI as usual (go to `sdl_hmi` folder and run in terminal `chromium-browser index.html`). If forwarding is working as expected then HMI will be able to connect to SDL on emulator.
 
