@@ -17,6 +17,8 @@ https://developer.android.com/studio/command-line/adb#forwardports
 
 https://github.com/snail007/goproxy
 
+**Note**: that installation of goproxy requires root privileges.
+
 4. Once installed, run the following command in the terminal:
 
 proxy tcp -p ":12346" -T tcp -P "localhost:12345"
