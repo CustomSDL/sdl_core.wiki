@@ -17,7 +17,7 @@ https://developer.android.com/studio/command-line/adb#forwardports
 
 https://github.com/snail007/goproxy
 
-**Note**: that installation of goproxy requires root privileges.
+**Note**: Installation of goproxy requires root privileges.
 
 4. Once installed, run the following command in the terminal:
 
