@@ -25,7 +25,7 @@ Port 2020 is default port for connection with WebEngine applications.
 
 ![webengine_loaded](images/webengine_loaded.png)
 
-6. In the popup window, just click Activate App:
+6. Note that by default "SDL port" is 2020, because this port is used for connection with WebEngine apps. In the popup window, just click Activate App:
 
 ![activate_webengine](images/activate_webengine.png)
 
