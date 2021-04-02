@@ -20,3 +20,5 @@ This is a default port for HMI to communicate with SDL. It is specified in Flags
 If you see following, then SDL has been successfully connected to the HMI:
 
 ![hmi_connects_to_sdl](images/hmi_connect.png)
+
+### **Note: Will be deprecated in the future since a separate APK for HMI (SharpHMI) is available**
