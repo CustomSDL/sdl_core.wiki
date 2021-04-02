@@ -33,4 +33,6 @@ Build and deploy it to your emulator at this step.
 
 15. Now you can send any RPC with option "encrypted" and make sure that you can see "Protected: true" in corresponding response.
 
+![encrypted_command](images/encrypted_command.png)
+
 16. You also can start secure service for audio or video streaming from menu "Stream Services" (see corresponding [guide](https://github.com/CustomSDL/sdl_core/wiki/How-to-start-video-and-audio-streaming-with-Android-SDL)).
