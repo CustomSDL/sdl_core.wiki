@@ -2,7 +2,7 @@
 
 1. Check if you have the necessary NDK version (now it should be 21.0.6113669 in your Android SDK folder).
 2. Create empty folder for 3rd party libraries: `/home/<usr_name>/android_3rd_party_libs`
-2. Open .bashrc (depending on terminal you are using) in your home folder and add a new function with all your specific paths:
+3. Open .bashrc (depending on terminal you are using) in your home folder and add a new function with all your specific paths:
 
 `function start_android_studio {`
 
@@ -19,11 +19,11 @@
 
 Note, that this is a one-time action. No need to do it every time.
 
-3. Save the changes and restart the terminal in your system.
+4. Save the changes and restart the terminal in your system.
 
-4. Open terminal and type `start_android_studio`
+5. Open terminal and type `start_android_studio`
 
-5. At this point, your Android Studio will be opened with the all required environment variables set, so gradle will be able to forward them to cmake.
+6. At this point, your Android Studio will be opened with the all required environment variables set, so gradle will be able to forward them to cmake.
 
 
 ## How to build Android APK
