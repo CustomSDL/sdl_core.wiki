@@ -25,10 +25,18 @@ This will redirect TCP port 5080 from your host machine to 5080 port of your emu
 
 5. Once app is activated, in your SPT open side menu and click `Streaming Services`.
 
-6. Start audio streaming by clicking start secure/unsecure audio service:
+6. Start audio streaming by clicking start secure/unsecure audio service.
+
+WebHMI shows prompt: "Would you like to start Audio Stream?". Respond with yes to the HMI Prompt.
+
+Mobile app starts the audio streaming:
 
 ![audio_stream](images/audio_stream.png)
 
-7. Start video streaming by clicking start secure/unsecure video service:
+7. Start video streaming by clicking start secure/unsecure video service.
+
+WebHMI shows prompt: "Would you like to start Video Stream?". Respond with yes to the HMI Prompt.
+
+Mobile app starts the video streaming:
 
 ![video_streaming](images/video_streaming.png)
