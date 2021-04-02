@@ -1,19 +1,20 @@
 ## How to setup Android Studio properly
 
 1. Check if you have the necessary NDK version (now it should be 21.0.6113669 in your Android SDK folder).
+2. Create empty folder for 3rd party libraries: `/home/<usr_name>/android_3rd_party_libs`
 2. Open .bashrc (depending on terminal you are using) in your home folder and add a new function with all your specific paths:
 
 `function start_android_studio {`
 
   `export ORG_GRADLE_NDK_DIR=/home/<usr_name>/Android/Sdk/ndk/21.0.6113669`
 
-  `export THIRD_PARTY_INSTALL_PREFIX=/home/<usr_name>/git/lib/android`
+  `export THIRD_PARTY_INSTALL_PREFIX=/home/<usr_name>/android_3rd_party_libs`
 
-  `export THIRD_PARTY_INSTALL_PREFIX_ARCH=/home/<usr_name>/git/lib/android`
+  `export THIRD_PARTY_INSTALL_PREFIX_ARCH=/home/<usr_name>/android_3rd_party_libs`
 
   `export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$THIRD_PARTY_INSTALL_PREFIX/lib`
 
-  `/home/<usr_name>/Programs/android-studio/bin/studio.sh`
+  `/home/<path-to-android-studio>/android-studio/bin/studio.sh`
 `}`
 
 Note, that this is a one-time action. No need to do it every time.
@@ -32,8 +33,8 @@ Note, that this is a one-time action. No need to do it every time.
 
 2. Run Gradle (`File` --> `Sync Project with Gradle Files`)
 
-3. Run custom task `_buildFullSdlApk` to add all necessary shared libraries to bundle:
+3. Make project as usual (`Build` --> `Make Project`)
+
+4. Run custom task `_buildFullSdlApk` to add all necessary shared libraries to bundle:
 
 ![custom_task](images/android_custom_task.png)
-
-4. Make project as usual (`Build` --> `Make Project`)
