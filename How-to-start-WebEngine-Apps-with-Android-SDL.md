@@ -11,6 +11,7 @@ Android/Sdk/platform-tools
 ./adb forward tcp:2020 tcp:2020
 
 This will redirect TCP port 2020 from your host machine to 2020 port of your emulated device.
+Port 2020 is default port for connection with WebEngine applications.
 
 3. Open your WebHMI, go to apps menu and click App Store. Click on `Hello WebEngine` app in the list:
 
