@@ -12,26 +12,29 @@ In Android Studio, open Device File Explorer and navigate to external path folde
 4. Right click on the `Files` folder and select `Upload`.
 Upload from your host machine the following files:
 
-sdl_core/app/.cxx/cmake/debug/x86_64/src/appMain/androidSmartDeviceLink.ini
+`sdl_core/app/.cxx/cmake/debug/x86_64/src/appMain/androidSmartDeviceLink.ini`
 
-sdl_core/app/.cxx/cmake/debug/x86_64/src/appMain/audio.8bit.wav
+`sdl_core/app/.cxx/cmake/debug/x86_64/src/appMain/audio.8bit.wav`
 
-sdl_core/app/.cxx/cmake/debug/x86_64/src/appMain/hmi_capabilities.json
+`sdl_core/app/.cxx/cmake/debug/x86_64/src/appMain/hmi_capabilities.json`
 
-sdl_core/app/.cxx/cmake/debug/x86_64/src/appMain/log4cxx.properties
+`sdl_core/app/.cxx/cmake/debug/x86_64/src/appMain/log4cxx.properties`
 
-sdl_core/app/.cxx/cmake/debug/x86_64/src/appMain/policy.ini
+`sdl_core/app/.cxx/cmake/debug/x86_64/src/appMain/policy.ini`
 
-sdl_core/app/.cxx/cmake/debug/x86_64/src/appMain/sdl_preloaded_pt.json
+`sdl_core/app/.cxx/cmake/debug/x86_64/src/appMain/sdl_preloaded_pt.json`
 
-sdl_core/app/.cxx/cmake/debug/x86_64/src/appMain/*.so
+`sdl_core/app/.cxx/cmake/debug/x86_64/src/appMain/*.so`
 
 
 5. After previous step you should see following files in external path folder:
 
 ![external_path_folder](images/external_path_folder.png)
 
-5. Once all files uploaded, switch back to your emulator and click `Start SDL`
+6. Once all files uploaded, switch back to your emulator and click `Start SDL`
+
+After this return to Android Studio and open `Build` or `Logcat` view at the bottom of the screen.
+
 You should see SDL logs output after that:
 
 ![run_log](images/run_log.png)
