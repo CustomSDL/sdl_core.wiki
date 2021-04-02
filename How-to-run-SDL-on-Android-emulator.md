@@ -33,7 +33,7 @@ Upload from your host machine the following files:
 
 6. Once all files uploaded, switch back to your emulator and click `Start SDL`
 
-After this return to Android Studio and open `Build` or `Logcat` view at the bottom of the screen.
+After this return to Android Studio and open `Run` or `Logcat` view at the bottom of the screen.
 
 You should see SDL logs output after that:
 
