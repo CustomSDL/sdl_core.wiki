@@ -1,4 +1,4 @@
-__Note__: now Android SDL supports x86_64 architecture, so make sure that you choose compatible Android emulator. Good choice may be Pixel C API 28 x86_64. You also need to increase size of internal storage of this emulator up to 2 GB.
+__Note__: now Android SDL supports x86_64 architecture, so make sure that you choose compatible Android emulator. Good choice may be Pixel C API 28 x86_64. You also need to increase size of internal storage of this emulator up to 2 GB. To do this open AVD Manager, choose `Edit this AVD` near device of interest and then press `Show Advanced Settings` button. In opened window scroll to "Memory and Storage" section and change size of internal storage.
 
 1. Once you have built full SDL bundle, click `Run` in Android Studio. This will upload your bundle to your emulator and start the application.
 
