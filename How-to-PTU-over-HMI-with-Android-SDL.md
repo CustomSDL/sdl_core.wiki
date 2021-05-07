@@ -18,10 +18,16 @@ From directory with Andoid platform tools (...Android/Sdk/platform-tools) open t
 
 
 ## **Run HMI in insecure mode:**
+From terminal run following command, but change path to you hmi index.html file
 
-`chromium --disable-web-security --user-data-dir=/tmp file://< path to you /sdl_hmi/index.html file >`
+chromium --disable-web-security --user-data-dir=/tmp file://< **path to you /sdl_hmi/index.html file** >
 
-for example in my case it : `chromium --disable-web-security --user-data-dir=/tmp file:///home/vadym/work/sdl_lux/sdl_hmi/index.html`
+for example in my case it : 
+> `chromium --disable-web-security --user-data-dir=/tmp file:///home/vadym/work/sdl_lux/sdl_hmi/index.html`
+
+On a start page switch on `External Policies` check-box and press `OK` button
+
+![](https://raw.githubusercontent.com/wiki/CustomSDL/sdl_core/images/hmi_start_EX.jpg)
 
 ## **Run deploy server**
 
@@ -67,13 +73,23 @@ Run policy manager script ( path to android sdl sources.../sdl_core/app/src/main
 On HMI 
 open menu System Request and set on check-box "PTU using in-vehicle modem"
 
+![](https://raw.githubusercontent.com/wiki/CustomSDL/sdl_core/images/hmi_systemRequest.jpg)
+
 In settings->Policies click on UpdateSDL
+
+![](https://raw.githubusercontent.com/wiki/CustomSDL/sdl_core/images/hmi_updatePT.jpg)
 
 If everything is ok - HMI console should have messages like:
 > Message received: {"method": "SavePTUToFileResponse", "params": {"success": true}}
+
 > SettingsController.js:547 PTU: PTU has been saved!
+
 > SettingsController.js:556 PTU: PTU saved successfully
+
 > BasicCommunicationRPC.js:1234 FFW.SDL.OnReceivedPolicyUpdate
+
 > RPCClient.js:323 HMI -> SDL [15:0:15:490]: {"jsonrpc":"2.0","method":"SDL.OnReceivedPolicyUpdate","params":{"policyfile":"/home/vadym/work/sdl_lux/sdl_hmi/IVSU/PTU_202156_15015.json"}}
+
 > RPCSimpleClient.js:100 RPCSimpleClient: Connection is closed
+
 > RPCClient.js:137 SDL -> HMI [15:0:15:579]: {"jsonrpc":"2.0","method":"SDL.OnStatusUpdate","params":{"status":"UP_TO_DATE"}}
