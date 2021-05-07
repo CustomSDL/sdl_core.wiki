@@ -46,10 +46,7 @@ and then we need to run deploy server with "android" argument
 
 ## **Run Policy Server**
 
-Detailed instruction how to build and run Policy Server can be found there:
-https://luxproject.luxoft.com/confluence/pages/viewpage.action?spaceKey=FORDTCN&title=How+to+use+Policy+Server
-
-in short it is done like this:
+In short how to build and run SDL Policy Server:
 
 **Setup packages:**
 * sudo apt-get install nodejs-legacy
