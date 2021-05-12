@@ -10,6 +10,9 @@ _Yana: Suggest to remove this section_
 
 _Yana: suggest to add explanation how to build Core with EXTERNAL_PROPRIETARY_MODE (+ add screenshot with changes in gradle or cmake)_
 
+_Yana: also this step may be needed: Make updates in sdl_preloaded_pt:_
+_in file `sdl_preloaded_pt.json` in `endpoints` section put appropriate local IP-address (not 'localhost') instead of predefined `x.x.x.x` for `0x07` service (e.g. `192.168.1.129`)_
+
 
 First of all we need to build SDL core for Android with EXTERNAL_PROPRIETARY_MODE
 
