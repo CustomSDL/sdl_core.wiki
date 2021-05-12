@@ -4,20 +4,31 @@
 > also sdl core from android emulator able to communicate with the hmi runnig on host machine.
 
 
+_Yana: Suggest to remove this section_
+
 ## **Run SDL Core**
 
-Firs of all we need to build SDL core for Android with EXTERNAL_PROPRIETARY_MODE
+_Yana: suggest to add explanation how to build Core with EXTERNAL_PROPRIETARY_MODE (+ add screenshot with changes in gradle or cmake)_
+
+
+First of all we need to build SDL core for Android with EXTERNAL_PROPRIETARY_MODE
 
 And then run it on Android Emulator as mentioned [here](https://github.com/CustomSDL/sdl_core/wiki/How-to-run-SDL-on-Android-emulator)
 
 From directory with Andoid platform tools (...Android/Sdk/platform-tools) open terminal and run the following commands: 
-> `./adb root`
+> `./adb root` 
+
+_Yana: suggest to explain this step (why we need root)_
 
 > `./adb forward tcp:8087 tcp:8087`
 
 
 
 ## **Run HMI in insecure mode:**
+_Yana: suggest to go to sdl_hmi folder and run the next command from this folder:_
+
+_chromium --disable-web-security --user-data-dir=/tmp index.html_
+
 From terminal run following command, but change path to you hmi index.html file
 
 chromium --disable-web-security --user-data-dir=/tmp file://< **path to you /sdl_hmi/index.html file** >
@@ -49,20 +60,24 @@ and then we need to run deploy server with "android" argument
 In short how to build and run SDL Policy Server:
 
 **Setup packages:**
+
+_Yana: I cannot run  sudo apt-get install nodejs-legacy due to error (Package 'nodejs-legacy' has no installation candidate)_
+_Yana: just suggestion: "sudo apt-get install nodejs" + "npm config set registry http://registry.npmjs.org/" ???_ 
 * sudo apt-get install nodejs-legacy
 * sudo apt-get install npm
 
 **Setup Policy server**:
 * Clone `https://github.com/smartdevicelink/sdl_server` repository
 * Switch to `1.0.0` tag version
+_Yana: I need to add sudo here (like "sudo npm install")_
 * Build server by command `npm install`
-* In `config/index.js` in line `63` define appropriate local IP-address (e.g. replace `undefined` with `192.168.1.129`)
+* In `config/index.js` in line `63` define appropriate local IP-address (e.g. replace `undefined` with "192.168.1.129")
 * Run SDL Policy Server by command `npm start`
 
 ## **Policy manager**
 
 Run policy manager script ( path to android sdl sources.../sdl_core/app/src/main/cpp/src/appMain/sample_policy_manager.py) with --android argument:
-
+_Yana:  + "pip3 install tornado"_
 `python3 sample_policy_manager.py --pack_port 8088 --unpack_port 8089 --add_http_header --encryption --android`
 
 ## **Update policy tables**
