@@ -66,14 +66,13 @@ In short how to build and run SDL Policy Server:
 **Setup packages:**
 
 _Yana: I cannot run  sudo apt-get install nodejs-legacy due to error (Package 'nodejs-legacy' has no installation candidate)_
-_Yana: just suggestion: "sudo apt-get install nodejs" + "npm config set registry http://registry.npmjs.org/" ???_ 
 * sudo apt-get install nodejs-legacy
 * sudo apt-get install npm
 
 **Setup Policy server**:
 * Clone `https://github.com/smartdevicelink/sdl_server` repository
 * Switch to `1.0.0` tag version
-_Yana: I need to add sudo here (like "sudo npm install")_
+_Yana: I need to add sudo here (like "sudo npm install")_ or better try `npm install --allow-root` (to double-check)
 * Build server by command `npm install`
 * In `config/index.js` in line `63` define appropriate local IP-address (e.g. replace `undefined` with "192.168.1.129")
 * Run SDL Policy Server by command `npm start`
