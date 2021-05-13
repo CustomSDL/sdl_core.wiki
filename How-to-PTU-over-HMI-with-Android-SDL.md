@@ -15,6 +15,7 @@ _in file `sdl_preloaded_pt.json` in `endpoints` section put appropriate local IP
 
 
 First of all we need to build SDL core for Android with EXTERNAL_PROPRIETARY_MODE
+Yana: To do this we need 2 changes: `"-DEXTENDED_POLICY=EXTERNAL_PROPRIETARY"` in gradle (+ add screenshot) + `set (EXTENDED_POLICY "EXTERNAL_PROPRIETARY" CACHE STRING "Policy mode (PROPRIETARY, HTTP or EXTERNAL_PROPRIETARY)")` in sdl_core/app/src/main/cpp/CmakeLists.txt, line 62 (+ add screenshot)
 
 And then run it on Android Emulator as mentioned [here](https://github.com/CustomSDL/sdl_core/wiki/How-to-run-SDL-on-Android-emulator)
 
