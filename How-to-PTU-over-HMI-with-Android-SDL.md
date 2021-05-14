@@ -42,15 +42,15 @@ On a start page switch on `External Policies` check-box and press `OK` button
 
 ## **Run deploy server**
 
-From the folder where your hmi is located open a terminal and run following:
+From the `sdl_hmi` folder open a terminal and run following:
 
-`export PATH="< Directory with Andoid platform tools>/:$PATH"`
+`export PATH="<Directory with Andoid platform tools>/:$PATH"`
 
-in my case it's:
+In my case:
 
-`export PATH="/home/vadym/Android/Sdk/platform-tools/:$PATH"`
+`export PATH="/home/<user_name>/Android/Sdk/platform-tools/:$PATH"`
 
-and then we need to run deploy server with "android" argument
+And then run deploy server with "`android`" argument:
 
 `./deploy_server.sh android`
 
@@ -61,36 +61,51 @@ In short how to build and run SDL Policy Server:
 
 **Setup packages:**
 
-_Yana: I cannot run  sudo apt-get install nodejs-legacy due to error (Package 'nodejs-legacy' has no installation candidate)_
-* sudo apt-get install nodejs-legacy
+**_???: I cannot run  sudo apt-get install nodejs-legacy due to error (Package 'nodejs-legacy' has no installation candidate)_**
+* sudo apt-get install nodejs-legacy (**ToDo**: remove this row or suggest correct alternative, if needed)
 * sudo apt-get install npm
 
 **Setup Policy server**:
 * Clone `https://github.com/smartdevicelink/sdl_server` repository
 * Switch to `1.0.0` tag version
-_Yana: I need to add sudo here (like "sudo npm install")_ or better try `npm install --allow-root` (to double-check)
-* Build server by command `npm install`
-* In `config/index.js` in line `63` define appropriate local IP-address (e.g. replace `undefined` with "192.168.1.129")
-* Run SDL Policy Server by command `npm start`
+
+**_???: I've faced with numerous errors here, possibly due to permissions related to problematic installation NodeJS. Not sure how to deal with it better, I've tried to add sudo here (like "sudo npm install") or flag --allow-root ("npm install --allow-root")_**
+* Build server by command `npm install` (**Todo**: leave it as is or add option to deal with permissions)
+* Update content of `./data/policies/default.json` file accordingly since it will be used as PTU. The content of the file should be wrapped like below:
+
+> { "data": [
+
+> { "policy_table": { _(put here content for valid update)_ }}
+
+> ]}
+
+Also don't forget to change endpoint in this file: in `endpoints` section put appropriate local IP-address (not 'localhost') instead of predefined `x.x.x.x` for `0x07` service (e.g. `192.168.1.129`) (as in sdl_preloaded_pt before).
+
+* In `config/index.js` in line `63` define appropriate local IP-address (e.g. replace `undefined` with `'192.168.1.129'`)
+* Run SDL Policy Server by command `npm start`.
+
+There will be message in console: `[INFO]: Listening on http://localhost:3000`
 
 ## **Policy manager**
+As precondition you may need to install tornado package:
 
-Run policy manager script ( path to android sdl sources.../sdl_core/app/src/main/cpp/src/appMain/sample_policy_manager.py) with --android argument:
-_Yana:  + "pip3 install tornado"_
+`pip3 install tornado`
+
+Run policy manager script (`sdl_core/app/src/main/cpp/src/appMain/sample_policy_manager.py`) with `--android` argument:
+
 `python3 sample_policy_manager.py --pack_port 8088 --unpack_port 8089 --add_http_header --encryption --android`
 
 ## **Update policy tables**
 
-On HMI 
-open menu System Request and set on check-box "PTU using in-vehicle modem"
+On HMI open menu "System Request" and set on check-box "PTU using in-vehicle modem":
 
 ![](https://raw.githubusercontent.com/wiki/CustomSDL/sdl_core/images/hmi_systemRequest.jpg)
 
-In settings->Policies click on UpdateSDL
+In settings->Policies click on "UpdateSDL":
 
 ![](https://raw.githubusercontent.com/wiki/CustomSDL/sdl_core/images/hmi_updatePT.jpg)
 
-If everything is ok - HMI console should have messages like:
+If everything is OK HMI console should have following messages:
 > Message received: {"method": "SavePTUToFileResponse", "params": {"success": true}}
 
 > SettingsController.js:547 PTU: PTU has been saved!
