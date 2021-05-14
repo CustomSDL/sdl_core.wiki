@@ -1,44 +1,36 @@
-**NOTE:** It is assumed that the previous steps were completed successfully:
-> SDL core is builded and runing on the android emulator
-
-> also sdl core from android emulator able to communicate with the hmi runnig on host machine.
-
-
-_Yana: Suggest to remove this section_
-
 ## **Run SDL Core**
 
-_Yana: suggest to add explanation how to build Core with EXTERNAL_PROPRIETARY_MODE (+ add screenshot with changes in gradle or cmake)_
+First of all we need to change endpoint in sdl_preloaded_pt file. To do this in file `sdl_core/app/src/main/cpp/src/appMain/sdl_preloaded_pt.json` in `endpoints` section put appropriate local IP-address (not 'localhost') instead of predefined `x.x.x.x` for `0x07` service (e.g. `192.168.1.129`).
 
-_Yana: also this step may be needed: Make updates in sdl_preloaded_pt:_
-_in file `sdl_preloaded_pt.json` in `endpoints` section put appropriate local IP-address (not 'localhost') instead of predefined `x.x.x.x` for `0x07` service (e.g. `192.168.1.129`)_
+Then we need to build SDL core for Android under EXTERNAL_PROPRIETARY policy flow.
+To do this we need following changes:
+* Add argument "`-DEXTENDED_POLICY=EXTERNAL_PROPRIETARY`" to `sdl_core/app/build.gradle` file:
 
+* Modify line 62 in `sdl_core/app/src/main/cpp/CmakeLists.txt`: `set (EXTENDED_POLICY "EXTERNAL_PROPRIETARY" CACHE STRING "Policy mode (PROPRIETARY, HTTP or EXTERNAL_PROPRIETARY)")`:
 
-First of all we need to build SDL core for Android with EXTERNAL_PROPRIETARY_MODE
-Yana: To do this we need 2 changes: `"-DEXTENDED_POLICY=EXTERNAL_PROPRIETARY"` in gradle (+ add screenshot) + `set (EXTENDED_POLICY "EXTERNAL_PROPRIETARY" CACHE STRING "Policy mode (PROPRIETARY, HTTP or EXTERNAL_PROPRIETARY)")` in sdl_core/app/src/main/cpp/CmakeLists.txt, line 62 (+ add screenshot)
+After this sync project with gradle files. After successful synchronization in file `app/src/main/cpp/src/appMain/build_config.txt` line "`EXTENDED_POLICY:STRING=PROPRIETARY`" will be replaced with line "`EXTENDED_POLICY:STRING=EXTERNAL_PROPRIETARY`".
 
-And then run it on Android Emulator as mentioned [here](https://github.com/CustomSDL/sdl_core/wiki/How-to-run-SDL-on-Android-emulator)
-
-From directory with Andoid platform tools (...Android/Sdk/platform-tools) open terminal and run the following commands: 
-> `./adb root` 
-
-_Yana: suggest to explain this step (why we need root)_
-
-> `./adb forward tcp:8087 tcp:8087`
-
-
+And then [build](https://github.com/CustomSDL/sdl_core/wiki/How-to-build-SDL-for-Android) and [run](https://github.com/CustomSDL/sdl_core/wiki/How-to-run-SDL-on-Android-emulator) SDL on Android Emulator as usual.
 
 ## **Run HMI in insecure mode:**
-_Yana: suggest to go to sdl_hmi folder and run the next command from this folder:_
 
-_chromium --disable-web-security --user-data-dir=/tmp index.html_
+**Note**: Emulator should already be started at this point
 
-From terminal run following command, but change path to you hmi index.html file
+First of all, locate ADB tool which is by default in your SDK folder:
 
-chromium --disable-web-security --user-data-dir=/tmp file://< **path to you /sdl_hmi/index.html file** >
+`Android/Sdk/platform-tools`
 
-for example in my case it : 
-> `chromium --disable-web-security --user-data-dir=/tmp file:///home/vadym/work/sdl_lux/sdl_hmi/index.html`
+Run the following commands from terminal:
+
+`./adb root` (_to allow `adb push` and `adb pull` commands, which are needed to transfer policy data from host machine to emulator_)
+
+`./adb forward tcp:8087 tcp:8087`
+
+This will redirect TCP port 8087 from your host machine to 8087 port of your emulated device.
+
+Then go to `sdl_hmi` folder and run the next command from this folder:
+
+`chromium --disable-web-security --user-data-dir=/tmp index.html`
 
 On a start page switch on `External Policies` check-box and press `OK` button
 
