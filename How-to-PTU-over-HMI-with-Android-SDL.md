@@ -8,7 +8,7 @@ To do this we need following changes:
 
 ![gradle_external_flow](images/gradle_external_flow.png)
 
-* Modify line 62 in `sdl_core/app/src/main/cpp/CmakeLists.txt`: `set (EXTENDED_POLICY "EXTERNAL_PROPRIETARY" CACHE STRING "Policy mode (PROPRIETARY, HTTP or EXTERNAL_PROPRIETARY)")`:
+* Modify line 62 in `sdl_core/app/src/main/cpp/CmakeLists.txt`: change from `PROPRIETARY` to `EXTERNAL_PROPRIETARY`:
 
 ![cmake_external_flow](images/cmake_external_flow.png)
 
