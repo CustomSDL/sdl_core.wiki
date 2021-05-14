@@ -71,7 +71,7 @@ In short how to build and run SDL Policy Server:
 
 **_???: I've faced with numerous errors here, possibly due to permissions related to problematic installation NodeJS. Not sure how to deal with it better, I've tried to add sudo here (like "sudo npm install") or flag --allow-root ("npm install --allow-root")_**
 * Build server by command `npm install` (**Todo**: leave it as is or add option to deal with permissions)
-* Update content of `./data/policies/default.json` file accordingly since it will be used as PTU. The content of the file should be wrapped like below:
+* Update content of `./data/policies/default.json` file accordingly since it will be used as PTU. Note, that you cannot change name of this file, it is hard-coded. The content of this file should be wrapped like below:
 
 > { "data": [
 
@@ -108,16 +108,5 @@ In settings->Policies click on "UpdateSDL":
 ![](https://raw.githubusercontent.com/wiki/CustomSDL/sdl_core/images/hmi_updatePT.jpg)
 
 If everything is OK HMI console should have following messages:
-> Message received: {"method": "SavePTUToFileResponse", "params": {"success": true}}
 
-> SettingsController.js:547 PTU: PTU has been saved!
-
-> SettingsController.js:556 PTU: PTU saved successfully
-
-> BasicCommunicationRPC.js:1234 FFW.SDL.OnReceivedPolicyUpdate
-
-> RPCClient.js:323 HMI -> SDL [15:0:15:490]: {"jsonrpc":"2.0","method":"SDL.OnReceivedPolicyUpdate","params":{"policyfile":"/home/vadym/work/sdl_lux/sdl_hmi/IVSU/PTU_202156_15015.json"}}
-
-> RPCSimpleClient.js:100 RPCSimpleClient: Connection is closed
-
-> RPCClient.js:137 SDL -> HMI [15:0:15:579]: {"jsonrpc":"2.0","method":"SDL.OnStatusUpdate","params":{"status":"UP_TO_DATE"}}
+![ptu_success](images/ptu_success.png)
