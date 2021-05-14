@@ -79,6 +79,8 @@ In short how to build and run SDL Policy Server:
 
 > ]}
 
+For example, you can download this [file](files/default.json), which is compatible with sdl_server, and put it to `./data/policies/` instead of initial default.json file.
+
 Also don't forget to change endpoint in this file: in `endpoints` section put appropriate local IP-address (not 'localhost') instead of predefined `x.x.x.x` for `0x07` service (e.g. `192.168.1.129`) (as in sdl_preloaded_pt before).
 
 * In `config/index.js` in line `63` define appropriate local IP-address (e.g. replace `undefined` with `'192.168.1.129'`)
