@@ -95,6 +95,8 @@ Run policy manager script (`sdl_core/app/src/main/cpp/src/appMain/sample_policy_
 
 `python3 sample_policy_manager.py --pack_port 8088 --unpack_port 8089 --add_http_header --encryption --android`
 
+**_???: After each run of this script I face with connection issue (HMI doesn't see SDL, but SDL is running. To fix it I need to stop/start SDL again, and after this I can perform PTU). Todo: double-check this issue in another env_**
+
 ## **Update policy tables**
 
 On HMI open menu "System Request" and set on check-box "PTU using in-vehicle modem":
