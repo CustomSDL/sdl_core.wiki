@@ -9,4 +9,5 @@ Here you can find following instructions:
 * [How to start WebEngine Apps with Android SDL](https://github.com/CustomSDL/sdl_core/wiki/How-to-start-WebEngine-Apps-with-Android-SDL)
 * [How to establish secure connection with Android SDL](https://github.com/CustomSDL/sdl_core/wiki/How-to-establish-secure-connection-with-Android-SDL)
 * [How to build Android ported SDL for Linux](https://github.com/CustomSDL/sdl_core/wiki/How-to-build-Android-ported-SDL-for-Linux)
+* [How to PTU over HMI with Android SDL](https://github.com/CustomSDL/sdl_core/wiki/How-to-PTU-over-HMI-with-Android-SDL)
 
