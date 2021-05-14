@@ -6,7 +6,11 @@ Then we need to build SDL core for Android under EXTERNAL_PROPRIETARY policy flo
 To do this we need following changes:
 * Add argument "`-DEXTENDED_POLICY=EXTERNAL_PROPRIETARY`" to `sdl_core/app/build.gradle` file:
 
+![gradle_external_flow](images/gradle_external_flow.png)
+
 * Modify line 62 in `sdl_core/app/src/main/cpp/CmakeLists.txt`: `set (EXTENDED_POLICY "EXTERNAL_PROPRIETARY" CACHE STRING "Policy mode (PROPRIETARY, HTTP or EXTERNAL_PROPRIETARY)")`:
+
+![cmake_external_flow](images/cmake_external_flow.png)
 
 After this sync project with gradle files. After successful synchronization in file `app/src/main/cpp/src/appMain/build_config.txt` line "`EXTENDED_POLICY:STRING=PROPRIETARY`" will be replaced with line "`EXTENDED_POLICY:STRING=EXTERNAL_PROPRIETARY`".
 
