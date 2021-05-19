@@ -14,6 +14,9 @@ All architectures are divided into 5 build flavors:
 - universal_build - contains all 4 architectures, but has a huge output size
 
 Build flavors can be selected in Android Studio in the "Build Variants" tab usually located on the left bottom side of the window.
+Note, that Android studio won't allow you to deploy a selected flavor to the target device if it does not support the architecture provided by that flavor.
+
+![unsupported_arch](images/unsupported_arch.png)
 
 A good choice for Android emulators may be Pixel C API 28 x86_64.
 You also need to increase the size of the internal storage of this emulator up to 4 GB for a single architecture or about 8GB for the universal build.
