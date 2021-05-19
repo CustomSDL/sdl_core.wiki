@@ -46,6 +46,8 @@ If you Deny access, then SDL falls back to the default path in its private folde
 
 If you Allow access, then SDL creates the "SDL" folder in the root of external storage and uses it for writing applications data. This path will be displayed in the "External folder" field.
 
+__Note__: Currently, SDL Launcher supports "External folder" only for Android 9 or below. There are more restrictions since Android 10 which does not allow to provide write access to external storage in the same way.
+
 5. At each start of the SDL launcher application, it will check the consistency of assets in the "Cache folder". In case of application notices that some of the asset files are missing in the Files folder, it will automatically extract them from the bundle and copy them into the right place. It may take some time to copy all the assets (especially on the first start) so you will see the corresponding popup with a spinner while this process is in progress.
 
 ![initialize_assets](images/initialize_assets.png)
