@@ -13,6 +13,8 @@ All architectures are divided into 5 build flavors:
 - arm64_v8a - contains only `arm64_v8a` architecture
 - universal_build - contains all 4 architectures, but has a huge output size
 
+Build flavors can be selected in Android Studio in the "Build Variants" tab usually located on the left bottom side of the window.
+
 A good choice for Android emulators may be Pixel C API 28 x86_64.
 You also need to increase the size of the internal storage of this emulator up to 4 GB for a single architecture or about 8GB for the universal build.
 To do this open AVD Manager, choose `Edit this AVD` near the device of interest:
