@@ -61,16 +61,12 @@ In short how to build and run SDL Policy Server:
 
 **Setup packages:**
 
-**_???: I cannot run  sudo apt-get install nodejs-legacy due to error (Package 'nodejs-legacy' has no installation candidate)_**
-* sudo apt-get install nodejs-legacy (**ToDo**: remove this row or suggest correct alternative, if needed)
 * sudo apt-get install npm
 
 **Setup Policy server**:
 * Clone `https://github.com/smartdevicelink/sdl_server` repository
 * Switch to `1.0.0` tag version
-
-**_???: I've faced with numerous errors here, possibly due to permissions related to problematic installation NodeJS. Not sure how to deal with it better, I've tried to add sudo here (like "sudo npm install") or flag --allow-root ("npm install --allow-root")_**
-* Build server by command `npm install` (**Todo**: leave it as is or add option to deal with permissions)
+* Build server by command `npm install`
 * Update content of `./data/policies/default.json` file accordingly since it will be used as PTU. Note, that you cannot change name of this file, it is hard-coded. The content of this file should be wrapped like below:
 
 > { "data": [
@@ -97,7 +93,7 @@ Run policy manager script (`sdl_core/app/src/main/cpp/src/appMain/sample_policy_
 
 `python3 sample_policy_manager.py --pack_port 8088 --unpack_port 8089 --add_http_header --encryption --android`
 
-**_???: After each run of this script I face with connection issue (HMI doesn't see SDL, but SDL is running. To fix it I need to stop/start SDL again, and after this I can perform PTU). Todo: double-check this issue in another env_**
+After run of this script you may face with connection issue (HMI doesn't see SDL, but SDL is running). To fix that you need to stop/start SDL again, and after this your environment will be ready to perform PTU.
 
 ## **Update policy tables**
 
